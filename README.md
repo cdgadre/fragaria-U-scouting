@@ -5,6 +5,8 @@ in videos where each tub is filmed in one U-shaped sweep: down the tub, sideways
 up the tub, then over to the next tub. Results are written as dashboard JSONs and
 pictures, and can be uploaded to S3 and the database.
 
+IMP - upload to db and upload to s3 script is not there for security measures, please add it in the same folder before running pipeline
+
 ## Setup
 
 ```bash
