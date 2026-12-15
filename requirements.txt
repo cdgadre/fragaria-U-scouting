@@ -1,0 +1,9 @@
+# Sweep pipeline (tested with Python 3.11+ on these versions)
+ultralytics>=8.4
+torch>=2.0            # install the CUDA build from pytorch.org for an NVIDIA GPU
+opencv-python>=4.8
+numpy>=1.26
+scipy>=1.11
+shapely>=2.0
+matplotlib>=3.8
+easyocr>=1.7          # only needed for --per-tub (tag OCR)
